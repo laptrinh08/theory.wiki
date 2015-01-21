@@ -7,5 +7,5 @@ Thuật toán thường được mô tả dưới nhiều dạng khác nhau:
 
 - dạng  mã giả (pseudocode). 
 
-- dạng lưu đồ (flowchart).
+- [dạng lưu đồ](https://github.com/laptrinh08/theory/wiki/L%C6%B0u-%C4%91%E1%BB%93-thu%E1%BA%ADt-to%C3%A1n-l%C3%A0-g%C3%AC%3F) (flowchart).
 
