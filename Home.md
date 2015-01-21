@@ -1,0 +1,2 @@
+# Giới thiệu 
+**Lập trình** là một trong những bước quan trọng nhất trong quy trình giải quyết một bài toán. Nhiều ngôn ngữ lập trình đã  được ra  đời nhằm giúp chúng ta giải quyết các bài toán một cách hiệu quả nhất. Mỗi ngôn ngữlập trình có những thế mạnh và nhược điểm riêng. Các ngôn ngữ lập trình có thể chia ra thành hai loại chính là ngôn ngữ lập trình bậc thấp (gần gũi với ngôn ngữ máy), và ngôn ngữ lập trình bậc cao (gần gũi với ngôn ngữ tự nhiên của con người).
