@@ -1,0 +1,12 @@
+**Ngôn ngữ lập trình** là _hệ thống các ký hiệu tuân theo các qui ước về ngữ pháp và ngữ nghĩa_, dùng để xây dựng thành các chương trình cho máy tính.   
+Quá trình giải quyết một bài toán thông qua các bước khác nhau  để chuyển  đổi từ _ngôn ngữ tự nhiên_ mà con người hiểu  được sang _ngôn ngữ máy_ mà máy tính có thể hiểu và thực hiện được. Ngôn ngữ lập trình thường được chia ra thành hai loại: ngôn ngữ lập trình bậc thấp và ngôn ngữ lập trình bậc cao.
+
+- **Ngôn ngữ lập trình bậc thấp** như hợp ngữ(assembly language) hoặc mã máy là ngôn ngữ gần với ngôn ngữ máy mà máy tính có thể hiểu được. Đặc điểm chính của các ngôn ngữ này là chúng có liên quan chặt chẽ đến phần cứng của máy tính. Chương trình viết bằng các ngôn ngữ này có thể chạy mà không cần qua chương trình dịch. Các ngôn ngữ bậc thấp có thể dùng để viết những chương trình cần tối ưu hóa về tốc độ. Tuy nhiên, chúng thường khó hiểu đối với con người và không thuận tiện cho việc lập trình.
+
+- **Ngôn ngữ lập trình bậc cao** như Pascal, Ada, C, C++, C#, Java, Visual Basic, Perl, Python,… là các ngôn ngữ có mức độ trừu tượng hóa cao, gần với ngôn ngữ tự nhiên của con người hơn. Việc sử dụng các ngôn ngữ này cho việc lập trình do đó dễ dàng hơn và nhanh hơn rất nhiều so với ngôn ngữ lập trình bậc thấp. Khác với ngôn ngữ bậc thấp, chương trình viết bằng các ngôn ngữ bậc cao nói chung có thể sử dụng được trên nhiều loại máy tính khác nhau. Các  chương  trình  viết bằng một ngôn ngữ bậc cao muốn chạy được thì phải được dịch sang ngôn ngữ máy bằng cách sử dụng **chương trình dịch**. Chương trình dịch có thể chia ra thành hai loại là **trình biên dịch** và **trình thông dịch**.
+
+Ngôn ngữ bậc cao C, C++ yêu cầu loại chương trình dịch là trình biên dịch (compiler). Trình biên dịch dịch mã nguồn thành mã máy – dạng có thể thực thi được. Kết quả của việc dịch là một chương trình thực thi được và có thể chạy nhiều lần mà không cần dịch lại.
+
+Ví dụ, với ngôn ngữ C++ một trình biên dịch rất phổ biến là **gcc/g++** trong bộ GNU Compiler Collection(GCC) chạy  trong các môi trường Unix/Linux cũng như Windows. Ngoài ra, **Microsoft Visual C++** là trình biên dịch C++ phổ biến nhất trong môi trường Windows.
+
+Một số ngôn ngữ bậc cao khác như Perl, Python yêu cầu loại chương trình dịch gọi là **trình thông dịch (interpreter)**. Khác với trình biên dịch, thay vì dịch toàn bộ chương trình một lần, trình thông dịch vừa dịch vừa chạy chương trình, dịch đến đâu chạy chương trình đến đó.
