@@ -7,12 +7,15 @@ Giải thuật: Dùng vòng lặp được điều khiển bằng con đếm (co
 – số lần lặp biết trước
 
 
-Dung phương pháp làm mịn từng bước, chia làm 3 pha như sau
+**Bắt đầu bằng mã giả cho mức cao nhất**
+_Tính trung bình điểm thi của lớp_
+
+**Chia thành các nhiệm vụ nhỏ hơn (3 pha), liệt kê theo thứ tự**  
 + Khởi tạo: Khởi tạo các biến chương trình  
 + Xử lý: Nhập dữ liệu, điều chỉnh các biến trong chương trình  
 + Kết thúc: Tính và in kết quả cuối cùng  
 
-Làm mịn từng nhiệm vụ  
+**Làm mịn từng nhiệm vụ**  
 + làm min pha khởi tạo  
 Khi thực hiên _điều khiển lặp_ cần dùng một số biến: biến "con đếm" để đếm số lần lặp, biến "tổng" để lưu tổng điểm của tất cả sinh viên. Không cần biến "điểm trung bình" vì nó có thể suy ra từ "tổng" / "con đếm"    
 Đặt `tổng` bằng 0  
