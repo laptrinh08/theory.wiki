@@ -6,14 +6,14 @@ Theo phương pháp này, người thiết kế hệ thống chia các chức n�
 Việc phân tích này được thể hiện trực quan theo mã giả hay sơ đồ khối
 
 
-Các bước phân tích thiết kế trên xuống:
+**Các bước phân tích thiết kế trên xuống:**
 
 
 – Bắt đầu bằng mã giả cho mức cao nhất  
 – Chia thành các nhiệm vụ nhỏ hơn, liệt kê theo thứ tự  
-– Viết mã giả cho từng nhiệm vụ và tiếp tục làm mịn cho tới khi thay toàn bộ mã giả bằng C  
+– Viết mã giả cho từng nhiệm vụ, tiếp tục làm mịn cho tới khi thay toàn bộ mã giả bằng C  
 
-Thực hành trong thiết kế một ứng dụng
+**Thực hành trong thiết kế một ứng dụng**
 
 – Phân tích các nhiệm vụ chính của ứng dụng  
 – Liệt kê các biến: Ý nghĩa, kiểu biến, phạm vi tác dụng (đến các phần nào của ứng dụng)  
