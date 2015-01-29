@@ -19,4 +19,16 @@ Việc phân tích này được thể hiện trực quan theo mã giả hay sơ
 – Liệt kê các biến: Ý nghĩa, kiểu biến, phạm vi tác dụng (đến các phần nào của ứng dụng)  
 – Trong mỗi bước phân tích, sẽ xuất hiện thêm những biến con và các nhiệm vụ con, những định nghĩa này chỉ có tác dụng trong phạm vi nhiệm vụ con, do vậy, cần hạn chế tầm ảnh hưởng và khả năng can thiệp từ các nhiệm vụ khác
 
+**Phân tích trường hợp**  
+Nhiều chương trình thường có 3 pha  
++ Khởi tạo (Initialization)    Khởi tạo các biến chương trình  
++ Xử lý (Processing)   Nhập dữ liệu, điều chỉnh các biến trong chương trình  
++ Kết thúc (Termination)  Tính và in kết quả cuối cùng
+
+
+Làm mịn từng nhiệm vụ  
++ làm min pha khởi tạo  
++ làm min pha xử lý  
++ làm min pha kết thúc  
+Cho đến khi xong hết mọi nhiệm vụ 
 
