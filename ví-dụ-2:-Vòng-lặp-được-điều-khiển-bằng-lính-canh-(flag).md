@@ -9,7 +9,7 @@
 
 **Bắt đầu bằng mã giả cho mức cao nhất**
 
- Tính trung bình điểm thi của lớp__
+  _Tính trung bình điểm thi của lớp_
 
 **Chia thành các nhiệm vụ nhỏ hơn (3 pha)**, liệt kê theo thứ tự
 
@@ -19,4 +19,4 @@ Xử lý: Nhập dữ liệu, điều chỉnh các biến trong chương trình
 Kết thúc: Tính và in kết quả cuối cùng  
 
 
-**Làm mịn từng nhiệm vụ  **
+**Làm mịn từng nhiệm vụ**
