@@ -10,4 +10,6 @@ Các vấn đề chúng ta cần tìm hiểu sẽ là:
 - [Ngôn ngữ lập trình](https://github.com/laptrinh08/theory/wiki/Ng%C3%B4n-ng%E1%BB%AF-l%E1%BA%ADp-tr%C3%ACnh-l%C3%A0-g%C3%AC%3F) là gì?
 - [Phương pháp lập trình hướng cấu trúc](
 https://github.com/laptrinh08/theory/wiki/Ph%C6%B0%C6%A1ng-ph%C3%A1p-l%E1%BA%ADp-tr%C3%ACnh-h%C6%B0%E1%BB%9Bng-c%E1%BA%A5u-tr%C3%BAc)
+- [Môi trường lập trình](https://github.com/laptrinh08/theory/wiki/M%C3%B4i-tr%C6%B0%E1%BB%9Dng-l%E1%BA%ADp-tr%C3%ACnh)
+
 
